@@ -6,6 +6,8 @@ ZERO Studio объединяет многодорожечный монтаж, о
 
 **[Скачать ZERO Studio для Windows x64](https://github.com/vampirow13-jpg/ZERO-Studio/releases/latest)** · [Поддержать проект на DonationAlerts](https://www.donationalerts.com/r/zero_777_zzz)
 
+![Главное окно ZERO Studio с учебным проектом «Орбита»](docs/editor.png)
+
 ## Как открыть готовую программу
 
 1. На странице Releases скачайте **ZERO-Studio-0.5.0-Windows-x64.zip** из раздела Assets. Архивы Source code предназначены для разработчиков.
