@@ -1,0 +1,40 @@
+{
+  "name": "Wyzowl SFX Kit — complete selected collections",
+  "revision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+  "license": "CC0-1.0",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "unchangedAudio": true,
+  "bytes": 21406414,
+  "collections": [
+    {
+      "id": "sfx04-whooshes",
+      "name": "Пролёты воздуха",
+      "count": 9
+    },
+    {
+      "id": "sfx04-impacts",
+      "name": "Акцентные удары",
+      "count": 12
+    },
+    {
+      "id": "sfx04-cinematic-hits",
+      "name": "Киноудары",
+      "count": 8
+    },
+    {
+      "id": "sfx04-foley",
+      "name": "Предметные шумы",
+      "count": 12
+    },
+    {
+      "id": "sfx04-risers-and-fallers",
+      "name": "Подъёмы и спады",
+      "count": 12
+    },
+    {
+      "id": "sfx04-shimmers",
+      "name": "Мерцающие акценты",
+      "count": 9
+    }
+  ]
+}

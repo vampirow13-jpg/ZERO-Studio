@@ -1,0 +1,6 @@
+import './dsp05-kernel.js';
+class ZeroProcessor extends AudioWorkletProcessor{
+ constructor(options){super();let o=options.processorOptions||{};this.r=new ZeroAudioKernel.Rack(sampleRate,o.settings||ZeroAudioKernel.settings(),!!o.master);this.span=0;this.left=this.right=this.peak=0;this.ss=0;this.r.resetTime(o.ms||0);this.run=true;this.port.onmessage=e=>{let data=e.data;if(data.reset)this.r=new ZeroAudioKernel.Rack(sampleRate,data.p||this.r.p,this.r.master);else if(data.p)this.r.set(data.p,!!data.immediate);if(Number.isFinite(data.ms))this.r.resetTime(data.ms);if('active' in data)this.run=!!data.active}}
+ process(ins,outs){let dst=outs[0],a=ins[0]||[],side=ins[1]||[],n=dst[0]?.length||0;if(!n)return true;if(!this.run){dst[0].fill(0);dst[1]?.fill(0);return true}this.r.process(a[0],a[1],dst[0],dst[1]||dst[0],n,side[0],side[1]);for(let i=0;i<n;i++){this.left=Math.max(this.left,Math.abs(dst[0][i]));this.right=Math.max(this.right,Math.abs(dst[1]?.[i]||0));this.peak=Math.max(this.left,this.right);this.ss+=(dst[0][i]**2+(dst[1]?.[i]||0)**2)*.5}this.span+=n;if(this.span>=sampleRate*.055){this.port.postMessage({reduction20:this.r.reduction20(),left:this.left,right:this.right,peak:this.peak,rms:Math.sqrt(this.ss/this.span),ms:this.r.ms});this.span=0;this.left=this.right=this.peak=0;this.ss=0}return true}
+}
+registerProcessor('zero-rack-05',ZeroProcessor);

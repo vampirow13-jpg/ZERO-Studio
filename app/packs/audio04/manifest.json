@@ -1,0 +1,230 @@
+[
+  {
+    "id": "podcast",
+    "ru": "Подкаст",
+    "en": "Podcast",
+    "pack": "voice",
+    "values": {
+      "hp": 80,
+      "low": 1.5,
+      "mid": 2.5,
+      "high": 1.2,
+      "ratio": 3,
+      "threshold": -18,
+      "gain": 1.5
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "warm",
+    "ru": "Тёплый голос",
+    "en": "Warm voice",
+    "pack": "voice",
+    "values": {
+      "low": 3.5,
+      "mid": -0.6,
+      "high": -1.7,
+      "hp": 60,
+      "ratio": 2.2,
+      "threshold": -17
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "presence",
+    "ru": "Диктор",
+    "en": "Presenter",
+    "pack": "voice",
+    "values": {
+      "hp": 100,
+      "low": -1,
+      "mid": 3.7,
+      "high": 2.2,
+      "ratio": 3.3,
+      "threshold": -20,
+      "gain": 1.8
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "radio",
+    "ru": "Радиоэфир",
+    "en": "Broadcast band",
+    "pack": "voice",
+    "values": {
+      "hp": 280,
+      "lp": 3400,
+      "mid": 3.5,
+      "ratio": 4.2,
+      "threshold": -16
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "soft",
+    "ru": "Мягкий шёпот",
+    "en": "Soft whisper",
+    "pack": "voice",
+    "values": {
+      "hp": 125,
+      "low": -1.2,
+      "high": 3,
+      "ratio": 4,
+      "threshold": -25,
+      "gain": 2.5
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "low3",
+    "ru": "Ниже на терцию",
+    "en": "Minor third down",
+    "pack": "tone",
+    "values": {
+      "pitch": -3,
+      "low": 1,
+      "high": -0.4
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "high4",
+    "ru": "Выше на терцию",
+    "en": "Major third up",
+    "pack": "tone",
+    "values": {
+      "pitch": 4,
+      "low": -1,
+      "high": 0.5
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "octdown",
+    "ru": "Октава вниз",
+    "en": "Octave down",
+    "pack": "tone",
+    "values": {
+      "pitch": -12,
+      "hp": 30
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "octup",
+    "ru": "Октава вверх",
+    "en": "Octave up",
+    "pack": "tone",
+    "values": {
+      "pitch": 12,
+      "lp": 13500
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "vintage",
+    "ru": "Дрожание ленты",
+    "en": "Tape pulse",
+    "pack": "tone",
+    "values": {
+      "tremolo": 0.3,
+      "rate": 5.2,
+      "high": -3,
+      "low": 2.5
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "booth",
+    "ru": "Малая комната",
+    "en": "Small room",
+    "pack": "space",
+    "values": {
+      "room": "room",
+      "space": 0.38,
+      "hp": 55
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "hall",
+    "ru": "Концертный зал",
+    "en": "Concert hall",
+    "pack": "space",
+    "values": {
+      "room": "hall",
+      "space": 0.65,
+      "high": -0.7
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "slap",
+    "ru": "Короткий слэп",
+    "en": "Slapback",
+    "pack": "space",
+    "values": {
+      "room": "echo",
+      "space": 0.65,
+      "delay": 85
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "echo",
+    "ru": "Дальнее эхо",
+    "en": "Distant echo",
+    "pack": "space",
+    "values": {
+      "room": "echo",
+      "space": 0.72,
+      "delay": 290,
+      "high": -1
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  },
+  {
+    "id": "air",
+    "ru": "Воздушная пульсация",
+    "en": "Air tremolo",
+    "pack": "space",
+    "values": {
+      "room": "hall",
+      "space": 0.42,
+      "tremolo": 0.23,
+      "rate": 3.3,
+      "high": 2
+    },
+    "license": "CC0-1.0",
+    "author": "RedCon Studio",
+    "source": "web/audio04.js (original editorial settings)"
+  }
+]

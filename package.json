@@ -1,0 +1,19 @@
+{
+  "name": "zero-studio",
+  "productName": "ZERO",
+  "version": "0.5.0",
+  "description": "ZERO — локальная монтажная студия",
+  "main": "resources/app/main.cjs",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

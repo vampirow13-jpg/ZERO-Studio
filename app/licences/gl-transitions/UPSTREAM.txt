@@ -1,0 +1,6 @@
+https://github.com/gl-transitions/gl-transitions/tree/14e93a47278930d2bb4c06b0072217313a54b243/transitions/
+Commit 14e93a47278930d2bb4c06b0072217313a54b243
+Additions in ZERO revision 06 (MIT, per source header)
+CrossWarp.glsl · Eke Péter · https://github.com/gl-transitions/gl-transitions/blob/master/transitions/CrossWarp.glsl
+SimpleZoom.glsl · 0gust1 · https://github.com/gl-transitions/gl-transitions/blob/master/transitions/SimpleZoom.glsl
+See the Author and License at the head of each unmodified upstream shader. CPU/Canvas adaptations distributed as Studio Joins.

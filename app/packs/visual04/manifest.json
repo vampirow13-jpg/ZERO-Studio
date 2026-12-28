@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "scope": "Four complete RedCon-curated sets, NOT complete upstream libraries. Shipped original-source snapshots are for attribution/audit; runtime implements offline JavaScript and FFmpeg translations.",
+  "runtime": [
+    "../../web/packs04.js",
+    "../../pack04.py"
+  ],
+  "collections": [
+    {
+      "id": "p04-geometry",
+      "title": "Геометрия",
+      "type": "transition",
+      "count": 5,
+      "items": [
+        {
+          "id": "p04-stairs",
+          "title": "Лестница",
+          "adaptation": "Original diagonal staircase with eight vertical levels.",
+          "credit": "RedCon Studio",
+          "source": "original algorithm in pack04.py and web/packs04.js",
+          "revision": "0.4",
+          "license": "GPL-3.0-only",
+          "notice": "../../LICENSE",
+          "snapshot": null,
+          "bytes": 0
+        },
+        {
+          "id": "p04-saw",
+          "title": "Зубчатая шторка",
+          "adaptation": "Adapted moving triangular teeth with a fixed soft boundary.",
+          "credit": "gre",
+          "source": "https://github.com/gl-transitions/gl-transitions/blob/4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b/transitions/SawtoothWipe.glsl",
+          "revision": "4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b",
+          "license": "MIT",
+          "notice": "upstream/gl-transitions/LICENSE",
+          "snapshot": "upstream/gl-transitions/SawtoothWipe.glsl",
+          "bytes": 3116,
+          "sha256": "2a9ba34acb0b25870625fa0ac29ecae1c556db546aea784f6258edaf1e7560a8"
+        },
+        {
+          "id": "p04-bowtie",
+          "title": "Галстук-бабочка",
+          "adaptation": "Two symmetric triangular reveals with smooth analytic edges.",
+          "credit": "huynx",
+          "source": "https://github.com/gl-transitions/gl-transitions/blob/4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b/transitions/BowTieHorizontal.glsl",
+          "revision": "4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b",
+          "license": "MIT",
+          "notice": "upstream/gl-transitions/LICENSE",
+          "snapshot": "upstream/gl-transitions/BowTieHorizontal.glsl",
+          "bytes": 2664,
+          "sha256": "6eb1a9dbf726e0987652d88adcfb8877c452f83290f344b81b320cce0b0ddbd9"
+        },
+        {
+          "id": "p04-chess",
+          "title": "Шахматный ход",
+          "adaptation": "Alternating cells open in two phases, travelling horizontally inside each cell.",
+          "credit": "lql",
+          "source": "https://github.com/gl-transitions/gl-transitions/blob/4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b/transitions/Chessboard.glsl",
+          "revision": "4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b",
+          "license": "MIT",
+          "notice": "upstream/gl-transitions/LICENSE",
+          "snapshot": "upstream/gl-transitions/Chessboard.glsl",
+          "bytes": 686,
+          "sha256": "4e56fa83ae55978d4687a8a23b7d362c67682af11d7177d8038515b88c1b7915"
+        },
+        {
+          "id": "p04-comb",
+          "title": "Встречные гребни",
+          "adaptation": "Interleaved incoming strips translate in opposite directions over a held outgoing plate; not the two-sided upstream push.",
+          "credit": "gre",
+          "source": "https://github.com/gl-transitions/gl-transitions/blob/4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b/transitions/Comb.glsl",
+          "revision": "4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b",
+          "license": "MIT",
+          "notice": "upstream/gl-transitions/LICENSE",
+          "snapshot": "upstream/gl-transitions/Comb.glsl",
+          "bytes": 980,
+          "sha256": "89a5a0265c658f90defa08dd7bc5baff5ea5afa158ff33b5e16f59ee1180383e"
+        }
+      ],
+      "upstream_snapshot_bytes": 7446
+    },
+    {
+      "id": "p04-organic",
+      "title": "Стихия",
+      "type": "transition",
+      "count": 5,
+      "items": [
+        {
+          "id": "p04-wind",
+          "title": "Порыв ветра",
+          "adaptation": "Ragged smooth horizontal threshold at 103 normalized row levels.",
+          "credit": "gre",
+          "source": "https://github.com/gl-transitions/gl-transitions/blob/4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b/transitions/Wind.glsl",
+          "revision": "4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b",
+          "license": "MIT",
+          "notice": "upstream/gl-transitions/LICENSE",
+          "snapshot": "upstream/gl-transitions/Wind.glsl",
+          "bytes": 652,
+          "sha256": "a6af68366cd1feb21da596e6503994da8bb052c616ec73d4346006837494a01f"
+        },
+        {
+          "id": "p04-squares",
+          "title": "Облако квадратов",
+          "adaptation": "Smooth local dissolves with a deterministic 13 by 8 cell field.",
+          "credit": "gre",
+          "source": "https://github.com/gl-transitions/gl-transitions/blob/4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b/transitions/RandomSquares.glsl",
+          "revision": "4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b",
+          "license": "MIT",
+          "notice": "upstream/gl-transitions/LICENSE",
+          "snapshot": "upstream/gl-transitions/RandomSquares.glsl",
+          "bytes": 580,
+          "sha256": "844211ca33ae9f126fddfa9f3987bc853933c7ee2f919ca2d09def7d8040cb6a"
+        },
+        {
+          "id": "p04-rings",
+          "title": "Орбитальные кольца",
+          "adaptation": "Six alternating phased ring-sweeps without optional rim decoration.",
+          "credit": "gre",
+          "source": "https://github.com/gl-transitions/gl-transitions/blob/4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b/transitions/RingsWipe.glsl",
+          "revision": "4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b",
+          "license": "MIT",
+          "notice": "upstream/gl-transitions/LICENSE",
+          "snapshot": "upstream/gl-transitions/RingsWipe.glsl",
+          "bytes": 4648,
+          "sha256": "30d0784af26561be7d83a24857240ed9b5664cd25539d8d485b1c68ed4df8bee"
+        },
+        {
+          "id": "p04-spiral",
+          "title": "Спиральный вектор",
+          "adaptation": "An expanding polar phase field with a soft helical seam.",
+          "credit": "gre",
+          "source": "https://github.com/gl-transitions/gl-transitions/blob/4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b/transitions/SpiralWipe.glsl",
+          "revision": "4e0e00d3d2cc85a65b7e91f75a9a6b3c0393670b",
+          "license": "MIT",
+          "notice": "upstream/gl-transitions/LICENSE",
+          "snapshot": "upstream/gl-transitions/SpiralWipe.glsl",
+          "bytes": 1830,
+          "sha256": "2e2d4f4a3b958034987e1c0bf535cafd667333d2bafa6e4858e3e31fdc6e13d6"
+        },
+        {
+          "id": "p04-tide",
+          "title": "Линия прибоя",
+          "adaptation": "Original lateral wave interference with a vertical advance.",
+          "credit": "RedCon Studio",
+          "source": "original algorithm in pack04.py and web/packs04.js",
+          "revision": "0.4",
+          "license": "GPL-3.0-only",
+          "notice": "../../LICENSE",
+          "snapshot": null,
+          "bytes": 0
+        }
+      ],
+      "upstream_snapshot_bytes": 7710
+    },
+    {
+      "id": "p04-print",
+      "title": "Печатная мастерская",
+      "type": "video-effect",
+      "count": 5,
+      "items": [
+        {
+          "id": "p04-dotpress",
+          "title": "Растровая тушь",
+          "adaptation": "Adapted cross-rotated sinusoidal screening and luminance threshold with a paper/ink palette.",
+          "credit": "Evan Wallace",
+          "source": "https://github.com/evanw/glfx.js/blob/86ae72acfffcd50774507eb7b69887ba2493dc35/src/filters/fun/dotscreen.js",
+          "revision": "86ae72acfffcd50774507eb7b69887ba2493dc35",
+          "license": "MIT",
+          "notice": "upstream/glfx.js/LICENSE",
+          "snapshot": "upstream/glfx.js/dotscreen.js",
+          "bytes": 1525,
+          "sha256": "6479a970fa317d7aed2e93420ba1caf90d89aee01d512c4d19e92568d1f34bd1"
+        },
+        {
+          "id": "p04-cmy",
+          "title": "Цветной растр",
+          "adaptation": "Channel-dependent rotated screens; an RGB approximation, not a CMYK plate simulation.",
+          "credit": "Evan Wallace",
+          "source": "https://github.com/evanw/glfx.js/blob/86ae72acfffcd50774507eb7b69887ba2493dc35/src/filters/fun/colorhalftone.js",
+          "revision": "86ae72acfffcd50774507eb7b69887ba2493dc35",
+          "license": "MIT",
+          "notice": "upstream/glfx.js/LICENSE",
+          "snapshot": "upstream/glfx.js/colorhalftone.js",
+          "bytes": 1868,
+          "sha256": "5a303037f2ffe4c88a6e70534245702f293ca408bcf4040c6f46d6771cd2e5ed"
+        },
+        {
+          "id": "p04-etch",
+          "title": "Сухая игла",
+          "adaptation": "Original drypoint shading with spatial contrast and shadow hatching.",
+          "credit": "RedCon Studio",
+          "source": "original algorithm in pack04.py and web/packs04.js",
+          "revision": "0.4",
+          "license": "GPL-3.0-only",
+          "notice": "../../LICENSE",
+          "snapshot": null,
+          "bytes": 0
+        },
+        {
+          "id": "p04-riso",
+          "title": "Ризография",
+          "adaptation": "Original ink-palette remap with spatially offset registration.",
+          "credit": "RedCon Studio",
+          "source": "original algorithm in pack04.py and web/packs04.js",
+          "revision": "0.4",
+          "license": "GPL-3.0-only",
+          "notice": "../../LICENSE",
+          "snapshot": null,
+          "bytes": 0
+        },
+        {
+          "id": "p04-block",
+          "title": "Мозаичная плитка",
+          "adaptation": "Original 31 by 19 center-sampled pixel mosaic.",
+          "credit": "RedCon Studio",
+          "source": "original algorithm in pack04.py and web/packs04.js",
+          "revision": "0.4",
+          "license": "GPL-3.0-only",
+          "notice": "../../LICENSE",
+          "snapshot": null,
+          "bytes": 0
+        }
+      ],
+      "upstream_snapshot_bytes": 3393
+    },
+    {
+      "id": "p04-optics",
+      "title": "Оптическая камера",
+      "type": "video-effect",
+      "count": 5,
+      "items": [
+        {
+          "id": "p04-split",
+          "title": "Расщепление призмы",
+          "adaptation": "Original red/blue lateral dispersion at opposite image offsets.",
+          "credit": "RedCon Studio",
+          "source": "original algorithm in pack04.py and web/packs04.js",
+          "revision": "0.4",
+          "license": "GPL-3.0-only",
+          "notice": "../../LICENSE",
+          "snapshot": null,
+          "bytes": 0
+        },
+        {
+          "id": "p04-grain",
+          "title": "Серебряное зерно",
+          "adaptation": "Adapted additive monochrome grain; deterministic fixed lattice replaces the source noise hash (no temporal flicker).",
+          "credit": "Evan Wallace",
+          "source": "https://github.com/evanw/glfx.js/blob/86ae72acfffcd50774507eb7b69887ba2493dc35/src/filters/adjust/noise.js",
+          "revision": "86ae72acfffcd50774507eb7b69887ba2493dc35",
+          "license": "MIT",
+          "notice": "upstream/glfx.js/LICENSE",
+          "snapshot": "upstream/glfx.js/noise.js",
+          "bytes": 865,
+          "sha256": "2a07509ab0f897530936a0faee354afe449ac4c90d792e01a4b291b09b71e178"
+        },
+        {
+          "id": "p04-irisglass",
+          "title": "Световой круг",
+          "adaptation": "Adapted radial smooth falloff with controlled center and dark shoulder.",
+          "credit": "Evan Wallace",
+          "source": "https://github.com/evanw/glfx.js/blob/86ae72acfffcd50774507eb7b69887ba2493dc35/src/filters/adjust/vignette.js",
+          "revision": "86ae72acfffcd50774507eb7b69887ba2493dc35",
+          "license": "MIT",
+          "notice": "upstream/glfx.js/LICENSE",
+          "snapshot": "upstream/glfx.js/vignette.js",
+          "bytes": 905,
+          "sha256": "930248d9a75657b99dd640dd7c5016cfd98d05c139ec94693847f2c9cc508de4"
+        },
+        {
+          "id": "p04-swirl",
+          "title": "Вихревая линза",
+          "adaptation": "Adapted center-based inverse radial rotation with aspect-correct radius and rounded nearest sampling.",
+          "credit": "Evan Wallace",
+          "source": "https://github.com/evanw/glfx.js/blob/86ae72acfffcd50774507eb7b69887ba2493dc35/src/filters/warp/swirl.js",
+          "revision": "86ae72acfffcd50774507eb7b69887ba2493dc35",
+          "license": "MIT",
+          "notice": "upstream/glfx.js/LICENSE",
+          "snapshot": "upstream/glfx.js/swirl.js",
+          "bytes": 1273,
+          "sha256": "6dba98ccd343be4e1e3facc7712eef22c80b196a7e5ef8dc7d381e308dab5ca6"
+        },
+        {
+          "id": "p04-halation",
+          "title": "Свечение ореола",
+          "adaptation": "Original four-tap red highlight scatter returning warm light to neighbouring pixels.",
+          "credit": "RedCon Studio",
+          "source": "original algorithm in pack04.py and web/packs04.js",
+          "revision": "0.4",
+          "license": "GPL-3.0-only",
+          "notice": "../../LICENSE",
+          "snapshot": null,
+          "bytes": 0
+        }
+      ],
+      "upstream_snapshot_bytes": 3043
+    }
+  ]
+}

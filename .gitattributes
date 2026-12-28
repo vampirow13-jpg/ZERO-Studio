@@ -1,0 +1,27 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.ttf binary
+*.ico binary
+*.jpg binary
+*.png binary
+*.wav binary
+*.ogg binary
+*.mp4 binary
+*.zip binary
+*.bin binary
+*.cube -text
+
+# Preserve upstream source and license files exactly as supplied.
+app/licences/** -text -whitespace
+app/typefaces/** -text -whitespace
+app/studio_content/licenses/** -text -whitespace
+app/packs/visual04/upstream/** -text -whitespace
+examples/orbit/CREDITS/** -text -whitespace
+examples/practice04/CREDITS/** -text -whitespace

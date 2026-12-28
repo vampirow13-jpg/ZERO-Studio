@@ -1,0 +1,51 @@
+{
+  "wheels": [
+    [
+      "https://files.pythonhosted.org/packages/52/1f/a96759b33dab99647e57f94040d678c332e0d7eb595127d1e0b4e0b9af27/sherpa_onnx-1.13.8-cp313-cp313-win_amd64.whl",
+      2288187,
+      "195455d8d6cc49f616e9d459b7d08f10a32daf2ddcbe90d4d479a8ba9aab28bf"
+    ],
+    [
+      "https://files.pythonhosted.org/packages/94/38/64356ad97f68fffcf01fe7545407ad18a2ea86c1ffae5b0950f7fac73638/sherpa_onnx_core-1.13.8-py3-none-win_amd64.whl",
+      16903581,
+      "5579e80196d516e6dae23c8f629292ce3142ab8869925d32b94612fd86f93733"
+    ],
+    [
+      "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+      12573354,
+      "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+    ]
+  ],
+  "voices": {
+    "RU-ruslan": [
+      "vits-piper-ru_RU-ruslan-medium.tar.bz2",
+      67210684,
+      "0690b1cad01f86e8db9ba988af24898bdc1af774e23cb2e46b9c730269b6fd83"
+    ],
+    "RU-irina": [
+      "vits-piper-ru_RU-irina-medium.tar.bz2",
+      67153308,
+      "1fc0f54e5e084fe287c07909f2f6e0ba6d857864cf800e3ab80286a4e8233008"
+    ],
+    "RU-dmitri": [
+      "vits-piper-ru_RU-dmitri-medium.tar.bz2",
+      67188551,
+      "c86d0803737de13d441923ff3b3f309482fab8d7af3ec85949942809eb9a3660"
+    ],
+    "US-lessac": [
+      "vits-piper-en_US-lessac-medium.tar.bz2",
+      67230653,
+      "9e3febfacf0abf4270172d2958bcec246032b7e88efc2720840cc80c93de334e"
+    ],
+    "RU-denis": [
+      "vits-piper-ru_RU-denis-medium.tar.bz2",
+      67190991,
+      "efa4c18e0b5e32b81d1b6df36b9d312831e5d545200e27848ef926a4cd930300"
+    ],
+    "pocket": [
+      "sherpa-onnx-pocket-tts-int8-2026-01-26.tar.bz2",
+      98337865,
+      "f4da7c7bd465f7b91e89191487fe90504396a51d6f0bcf94d0787633e2657293"
+    ]
+  }
+}

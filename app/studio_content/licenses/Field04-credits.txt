@@ -1,0 +1,25 @@
+Field recordings. RedCon selection from ESC-10; NOT the whole ESC-50 database. All 12 source metadata rows are explicitly esc10=True and original sounds are CC0.
+
+Louisiana Rain 1.wav by uberhuberman, original CC0: https://freesound.org/people/uberhuberman/sounds/21189/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-21189-A-10.wav.
+
+medium heavey rain.wav by Walter_Odington, original CC0: https://freesound.org/people/Walter_Odington/sounds/26222/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-26222-A-10.wav.
+
+Waves in sea.wav by Ryding, original CC0: https://freesound.org/people/Ryding/sounds/125966/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-125966-A-11.wav.
+
+CFX-20130331-UK-DorsetSeaBeach02.wav by Carlvus, original CC0: https://freesound.org/people/Carlvus/sounds/182613/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-182613-A-11.wav.
+
+crackling_fire_021012.wav by moxobna (ранее sagetyrtle), original CC0: https://freesound.org/people/sagetyrtle/sounds/145774/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-145774-A-12.wav.
+
+Fire Crackling 01.wav by kingsrow, original CC0: https://freesound.org/people/kingsrow/sounds/181563/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-181563-A-12.wav.
+
+Old Scots Clock - Ticking.wav by fauxpress, original CC0: https://freesound.org/people/fauxpress/sounds/42139/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-42139-A-38.wav.
+
+Wind up clock with twin bell alarm by AngryAdam, original CC0: https://freesound.org/people/AngryAdam/sounds/131943/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-131943-A-38.wav.
+
+birmingham-nechells-rooster.wav by keithpeter, original CC0: https://freesound.org/people/keithpeter/sounds/107219/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-107219-A-1.wav.
+
+rose_bark.wav by nfrae, original CC0: https://freesound.org/people/nfrae/sounds/100032/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-100032-A-0.wav.
+
+Small Helicopter Takes Off by senorstudy, original CC0: https://freesound.org/people/senorstudy/sounds/172649/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-172649-A-40.wav.
+
+Chainsaws (distant) by micadoe, original CC0: https://freesound.org/people/micadoe/sounds/170338/. ESC-10 edit: Karol J. Piczak, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. RedCon redistributes the 5-second ESC-10 WAV unchanged: https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-170338-A-41.wav.

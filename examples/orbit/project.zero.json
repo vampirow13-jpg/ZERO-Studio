@@ -1,0 +1,682 @@
+{
+  "name": "Орбита · Сигнал с Луны",
+  "width": 1920,
+  "height": 1080,
+  "background": "#102724",
+  "description": "Учебный монтаж ZERO. Вложенный финальный титр, три перехода и автоматизация настоящей архивной радиосвязи.",
+  "credits": [
+    {
+      "title": "KSC_69-71212-sRGB~medium.mp4",
+      "author": "NASA / Marshall Space Flight Center; 70-мм трансфер: James Bilbrey",
+      "source": "https://images.nasa.gov/details/KSC_69-71212-sRGB",
+      "download": "https://images-assets.nasa.gov/video/KSC_69-71212-sRGB/KSC_69-71212-sRGB~medium.mp4",
+      "sourceSha256": "2928888df89bffb3c157867f98e6ec041c139122a138fc88d14c928818c18636",
+      "edit": "Apollo 11 launch transfer from 70mm; 31.0–37.5 s extract, no sound; no additional speed change.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "title": "eagle.jpg",
+      "author": "NASA",
+      "source": "https://science.nasa.gov/resource/eagles-return/",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/08/as11_44_6642.jpg",
+      "sourceSha256": "48fc35163f1da318c3b1ee79c03a8ca08328d4402afca2a92077047b4ee1ccb3",
+      "edit": "Eagle’s Return; AS11-44-6642; reframed as a 16:9 JPG.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "title": "earth.jpg",
+      "author": "NASA",
+      "source": "https://science.nasa.gov/resource/apollo-11-view-of-moon-limb-with-earth-on-the-horizon/",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/as11-44-6549_orig.jpg",
+      "sourceSha256": "110cb66ee1361c3459cfc7f5b0aa64cef61f1b46aaf473199dbc636d589580b4",
+      "edit": "Earth over lunar limb; AS11-44-6549; reframed as a 16:9 JPG.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "title": "foot.jpg",
+      "author": "NASA / Edwin “Buzz” Aldrin",
+      "source": "https://science.nasa.gov/resource/apollo-11-bootprint/",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/09/GPN-2001-000014.jpg",
+      "sourceSha256": "5e62af6678fda6f31efcf9cf4bbd23412dcbd067c19a0dbe79abcd8757e669af",
+      "edit": "Apollo 11 Bootprint; AS11-40-5878; reframed as a 16:9 JPG.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "title": "radio.mp3",
+      "author": "NASA / Apollo 11 mission communications",
+      "source": "https://www.nasa.gov/historical-sounds/",
+      "download": "https://www.nasa.gov/wp-content/uploads/2015/01/569462main_eagle_has_landed.mp3",
+      "sourceSha256": "c2cf9c2754ec3c2f7315acd4fcdd7d892fb2027919c1a80adf90a49f63c0316c",
+      "edit": "Eagle Has Landed; historical audio; converted to PCM 48 kHz, mono.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "author": "RedCon Studio",
+      "source": "Editor-native original information plate; scripts/tools/build_studio_demo.py",
+      "license": "CC0-1.0",
+      "note": "Original layout; IBM Plex Mono / Manrope (SIL OFL). No NASA logo or mission patch."
+    }
+  ],
+  "master": {
+    "audio05": {
+      "enabled": true,
+      "limitDb": -1.5
+    }
+  },
+  "version": 2,
+  "ticksPerSecond": 240000,
+  "fps": {
+    "num": 24,
+    "den": 1
+  },
+  "mainSequenceId": "main",
+  "assets": [
+    {
+      "id": "d9725fa1eca5feb1b6666c3e7dc19682d9e3a01ba0794bb359b5f4373e97f79f",
+      "name": "01 · Старт — плёнка 70 мм.mp4",
+      "kind": "video",
+      "duration": 1560000,
+      "width": 720,
+      "height": 720,
+      "hasAudio": false,
+      "credit": {
+        "title": "KSC_69-71212-sRGB~medium.mp4",
+        "author": "NASA / Marshall Space Flight Center; 70-мм трансфер: James Bilbrey",
+        "source": "https://images.nasa.gov/details/KSC_69-71212-sRGB",
+        "download": "https://images-assets.nasa.gov/video/KSC_69-71212-sRGB/KSC_69-71212-sRGB~medium.mp4",
+        "sourceSha256": "2928888df89bffb3c157867f98e6ec041c139122a138fc88d14c928818c18636",
+        "edit": "Apollo 11 launch transfer from 70mm; 31.0–37.5 s extract, no sound; no additional speed change.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "abccde3c265c19b13a064b330a076e0c2d6a225b94a37b79688eeb1ba1321dd9",
+      "name": "02 · Земля над Луной.jpg",
+      "kind": "image",
+      "duration": 1200000,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "credit": {
+        "title": "earth.jpg",
+        "author": "NASA",
+        "source": "https://science.nasa.gov/resource/apollo-11-view-of-moon-limb-with-earth-on-the-horizon/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/as11-44-6549_orig.jpg",
+        "sourceSha256": "110cb66ee1361c3459cfc7f5b0aa64cef61f1b46aaf473199dbc636d589580b4",
+        "edit": "Earth over lunar limb; AS11-44-6549; reframed as a 16:9 JPG.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "8db3fd5304957a10b3856bfd91f3fada9dda68b6717b814dab4ffe83e4610ee0",
+      "name": "03 · След на поверхности.jpg",
+      "kind": "image",
+      "duration": 1200000,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "credit": {
+        "title": "foot.jpg",
+        "author": "NASA / Edwin “Buzz” Aldrin",
+        "source": "https://science.nasa.gov/resource/apollo-11-bootprint/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/09/GPN-2001-000014.jpg",
+        "sourceSha256": "5e62af6678fda6f31efcf9cf4bbd23412dcbd067c19a0dbe79abcd8757e669af",
+        "edit": "Apollo 11 Bootprint; AS11-40-5878; reframed as a 16:9 JPG.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "b8d074bcce02214404936e1d26f561791efd91942fddf65b6361b5fc75c6ceee",
+      "name": "04 · Возвращение Орла.jpg",
+      "kind": "image",
+      "duration": 1200000,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "credit": {
+        "title": "eagle.jpg",
+        "author": "NASA",
+        "source": "https://science.nasa.gov/resource/eagles-return/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/08/as11_44_6642.jpg",
+        "sourceSha256": "48fc35163f1da318c3b1ee79c03a8ca08328d4402afca2a92077047b4ee1ccb3",
+        "edit": "Eagle’s Return; AS11-44-6642; reframed as a 16:9 JPG.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "a1bea0b842316f92f291c5e80a7596bdc8890d09c36179cf030a4ff3ff3492cb",
+      "name": "Радиосвязь · Орёл совершил посадку.wav",
+      "kind": "audio",
+      "duration": 1279440,
+      "width": 0,
+      "height": 0,
+      "hasAudio": true,
+      "credit": {
+        "title": "radio.mp3",
+        "author": "NASA / Apollo 11 mission communications",
+        "source": "https://www.nasa.gov/historical-sounds/",
+        "download": "https://www.nasa.gov/wp-content/uploads/2015/01/569462main_eagle_has_landed.mp3",
+        "sourceSha256": "c2cf9c2754ec3c2f7315acd4fcdd7d892fb2027919c1a80adf90a49f63c0316c",
+        "edit": "Eagle Has Landed; historical audio; converted to PCM 48 kHz, mono.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "0c959588d1bf9f6e115469f25129f582d55c5838db623f1b49319b8085beb51b",
+      "name": "Звуковое оформление · Гул.wav",
+      "kind": "audio",
+      "duration": 1200000,
+      "width": 0,
+      "height": 0,
+      "hasAudio": true,
+      "credit": {
+        "author": "Kenney",
+        "license": "CC0-1.0",
+        "source": "https://opengameart.org/content/sci-fi-sounds",
+        "upstreamPath": "Audio/spaceEngineLarge_000.ogg"
+      }
+    },
+    {
+      "id": "66614792c691bfde0252eb1c87ffad56d6119dcfee4fc4720dd8dc209de18b06",
+      "name": "Карточка фильма · подписи.png",
+      "kind": "image",
+      "duration": 1200000,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "credit": {
+        "author": "RedCon Studio",
+        "source": "Editor-native original information plate; scripts/tools/build_studio_demo.py",
+        "license": "CC0-1.0",
+        "note": "Original layout; IBM Plex Mono / Manrope (SIL OFL). No NASA logo or mission patch."
+      }
+    },
+    {
+      "name": "Пролёт · средний · мягкий.wav",
+      "kind": "audio",
+      "transfer": "",
+      "primaries": "",
+      "duration": 130080,
+      "width": 0,
+      "height": 0,
+      "hasAudio": true,
+      "id": "a114611a09e02ab26cfbd8d796279eac358b6df4c3923db3f269ac34c340eeac",
+      "credit": {
+        "author": "Wyzowl",
+        "license": "CC0-1.0",
+        "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav",
+        "upstreamPath": "sounds/whooshes/whoosh-medium-soft.wav",
+        "origin": "Procedural sound design with Claude under Wyzowl supervision; not a field recording."
+      }
+    },
+    {
+      "name": "Удар · глубокий · мягкий.wav",
+      "kind": "audio",
+      "transfer": "",
+      "primaries": "",
+      "duration": 306240,
+      "width": 0,
+      "height": 0,
+      "hasAudio": true,
+      "id": "5cde20390327d485f3b6c7ce42c295cffa61880d72e3f1238449fb5c32d330e7",
+      "credit": {
+        "author": "Wyzowl",
+        "license": "CC0-1.0",
+        "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-deep-soft.wav",
+        "upstreamPath": "sounds/impacts/impact-deep-soft.wav",
+        "origin": "Procedural sound design with Claude under Wyzowl supervision; not a field recording."
+      }
+    },
+    {
+      "name": "Блеск · короткий · мягкий.wav",
+      "kind": "audio",
+      "transfer": "",
+      "primaries": "",
+      "duration": 114720,
+      "width": 0,
+      "height": 0,
+      "hasAudio": true,
+      "id": "c0cdc8cc61e6b1dd0b16732161ff3967ad6242e2f673957bef88a49805c6286e",
+      "credit": {
+        "author": "Wyzowl",
+        "license": "CC0-1.0",
+        "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-short-soft.wav",
+        "upstreamPath": "sounds/shimmers/shimmer-short-soft.wav",
+        "origin": "Procedural sound design with Claude under Wyzowl supervision; not a field recording."
+      }
+    }
+  ],
+  "sequences": [
+    {
+      "id": "main",
+      "tracks": [
+        {
+          "id": "v1",
+          "name": "Кинохроника",
+          "kind": "video",
+          "hidden": false,
+          "muted": false,
+          "locked": false,
+          "clips": [
+            {
+              "id": "shot-liftoff",
+              "start": 0,
+              "duration": 840000,
+              "scale": 0.97,
+              "x": 0.207,
+              "source": {
+                "assetId": "d9725fa1eca5feb1b6666c3e7dc19682d9e3a01ba0794bb359b5f4373e97f79f"
+              },
+              "sourceIn": 180000,
+              "editOrder": 0
+            },
+            {
+              "id": "shot-earth",
+              "start": 720000,
+              "duration": 720000,
+              "scale": 1.075,
+              "keys": [
+                {
+                  "t": 0,
+                  "x": -0.017,
+                  "y": 0.002
+                },
+                {
+                  "t": 600000,
+                  "x": 0.012,
+                  "y": -0.008
+                }
+              ],
+              "join": {
+                "leftId": "shot-liftoff",
+                "kind": "fade",
+                "duration": 120000
+              },
+              "color04": {
+                "enabled": true,
+                "exposure": 0.12,
+                "contrast": 1.05,
+                "saturation": 1.07,
+                "temperature": 0,
+                "tint": 0,
+                "strength": 0.56,
+                "lut": "alpine"
+              },
+              "motion04": {
+                "enabled": true,
+                "keys": [
+                  {
+                    "t": 0,
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "angle": 0,
+                    "opacity": 1
+                  },
+                  {
+                    "t": 720000,
+                    "x": 0.012,
+                    "y": 0,
+                    "scale": 1.055,
+                    "angle": 0,
+                    "opacity": 1
+                  }
+                ]
+              },
+              "source": {
+                "assetId": "abccde3c265c19b13a064b330a076e0c2d6a225b94a37b79688eeb1ba1321dd9"
+              },
+              "sourceIn": 0,
+              "editOrder": 1
+            },
+            {
+              "id": "shot-foot",
+              "start": 1320000,
+              "duration": 720000,
+              "scale": 1.07,
+              "keys": [
+                {
+                  "t": 0,
+                  "x": 0.012,
+                  "y": -0.02
+                },
+                {
+                  "t": 600000,
+                  "x": -0.015,
+                  "y": 0.012
+                }
+              ],
+              "join": {
+                "leftId": "shot-earth",
+                "kind": "p04-stairs",
+                "duration": 120000
+              },
+              "source": {
+                "assetId": "8db3fd5304957a10b3856bfd91f3fada9dda68b6717b814dab4ffe83e4610ee0"
+              },
+              "sourceIn": 0,
+              "editOrder": 2
+            },
+            {
+              "id": "shot-eagle",
+              "start": 1920000,
+              "duration": 840000,
+              "scale": 1.06,
+              "keys": [
+                {
+                  "t": 0,
+                  "x": -0.018,
+                  "y": 0.006
+                },
+                {
+                  "t": 780000,
+                  "x": 0.014,
+                  "y": -0.009
+                }
+              ],
+              "join": {
+                "leftId": "shot-foot",
+                "kind": "fade",
+                "duration": 120000
+              },
+              "color04": {
+                "enabled": true,
+                "exposure": 0,
+                "contrast": 1.01,
+                "saturation": 1,
+                "temperature": 0,
+                "tint": 0,
+                "strength": 0.42,
+                "lut": "silver"
+              },
+              "source": {
+                "assetId": "b8d074bcce02214404936e1d26f561791efd91942fddf65b6361b5fc75c6ceee"
+              },
+              "sourceIn": 0,
+              "editOrder": 3
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "name": "Графика",
+          "kind": "video",
+          "hidden": false,
+          "muted": false,
+          "locked": false,
+          "clips": [
+            {
+              "id": "opening-plate",
+              "start": 0,
+              "duration": 720000,
+              "source": {
+                "assetId": "66614792c691bfde0252eb1c87ffad56d6119dcfee4fc4720dd8dc209de18b06"
+              },
+              "sourceIn": 0,
+              "editOrder": 4
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "name": "Титры",
+          "kind": "text",
+          "hidden": false,
+          "muted": false,
+          "locked": false,
+          "clips": [
+            {
+              "id": "headline",
+              "start": 0,
+              "duration": 720000,
+              "kind": "text",
+              "text": "Орбита",
+              "fontSize": 154,
+              "x": -0.315,
+              "y": -0.034,
+              "fontFamily": "cormorantgaramond",
+              "color": "#faf2da",
+              "source": {},
+              "sourceIn": 0,
+              "editOrder": 5,
+              "implicitSourceIn": true
+            },
+            {
+              "id": "earth-note",
+              "start": 840000,
+              "duration": 432000,
+              "kind": "text",
+              "text": "02   /   ЗЕМЛЯ С ЛУННОЙ ОРБИТЫ",
+              "fontSize": 34,
+              "x": -0.29,
+              "y": -0.35,
+              "fontFamily": "ibmplexmono",
+              "color": "#faf2da",
+              "source": {},
+              "sourceIn": 0,
+              "editOrder": 6,
+              "implicitSourceIn": true
+            },
+            {
+              "id": "open-final-titles",
+              "start": 2070000,
+              "duration": 600000,
+              "name": "Финал · два титра",
+              "originalExtent05": 2500,
+              "nestedOrder05": [
+                "eagle-note",
+                "zero-signal-title"
+              ],
+              "source": {
+                "sequenceId": "radio-coda"
+              },
+              "sourceIn": 0,
+              "editOrder": 7,
+              "implicitSourceIn": true
+            }
+          ]
+        },
+        {
+          "id": "a1",
+          "name": "Звук",
+          "kind": "audio",
+          "hidden": false,
+          "muted": false,
+          "locked": false,
+          "clips": [
+            {
+              "id": "score-engine",
+              "start": 0,
+              "duration": 900000,
+              "volume": -15,
+              "fadeIn": 55200,
+              "fadeOut": 156000,
+              "source": {
+                "assetId": "0c959588d1bf9f6e115469f25129f582d55c5838db623f1b49319b8085beb51b"
+              },
+              "sourceIn": 0,
+              "editOrder": 8
+            },
+            {
+              "id": "comms",
+              "start": 1020000,
+              "duration": 1279440,
+              "volume": 0,
+              "fadeIn": 2880,
+              "fadeOut": 10800,
+              "audio05": {
+                "enabled": true,
+                "gainDb": 0,
+                "fadeInMs": 100,
+                "fadeOutMs": 280,
+                "highDb": 1.5,
+                "compRatio": 2.4,
+                "thresholdDb": -20,
+                "gainKeys": [
+                  {
+                    "t": 0,
+                    "db": -3
+                  },
+                  {
+                    "t": 172800,
+                    "db": 0
+                  },
+                  {
+                    "t": 1041600,
+                    "db": 0
+                  },
+                  {
+                    "t": 1272000,
+                    "db": -4
+                  }
+                ]
+              },
+              "source": {
+                "assetId": "a1bea0b842316f92f291c5e80a7596bdc8890d09c36179cf030a4ff3ff3492cb"
+              },
+              "sourceIn": 0,
+              "editOrder": 9
+            }
+          ]
+        },
+        {
+          "id": "fx04",
+          "name": "Оформление · FX",
+          "kind": "audio",
+          "hidden": false,
+          "muted": false,
+          "locked": false,
+          "audio04": {
+            "enabled": true,
+            "room": "room",
+            "space": 0.19,
+            "low": -1.5,
+            "high": -2
+          },
+          "clips": [
+            {
+              "id": "art-sound-0",
+              "start": 667200,
+              "duration": 130080,
+              "volume": -16,
+              "fadeIn": 1200,
+              "fadeOut": 7200,
+              "source": {
+                "assetId": "a114611a09e02ab26cfbd8d796279eac358b6df4c3923db3f269ac34c340eeac"
+              },
+              "sourceIn": 0,
+              "editOrder": 10
+            },
+            {
+              "id": "art-sound-1",
+              "start": 1339200,
+              "duration": 306240,
+              "volume": -20,
+              "fadeIn": 1200,
+              "fadeOut": 7200,
+              "source": {
+                "assetId": "5cde20390327d485f3b6c7ce42c295cffa61880d72e3f1238449fb5c32d330e7"
+              },
+              "sourceIn": 0,
+              "editOrder": 11
+            },
+            {
+              "id": "art-sound-2",
+              "start": 1926000,
+              "duration": 114720,
+              "volume": -18,
+              "fadeIn": 1200,
+              "fadeOut": 7200,
+              "source": {
+                "assetId": "c0cdc8cc61e6b1dd0b16732161ff3967ad6242e2f673957bef88a49805c6286e"
+              },
+              "sourceIn": 0,
+              "editOrder": 12
+            }
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "id": "learning-a",
+          "t": 720000,
+          "name": "01 · Переход к Земле",
+          "color": "#48d1ba"
+        },
+        {
+          "id": "learning-b",
+          "t": 1032000,
+          "name": "02 · Радиосвязь: линия громкости",
+          "color": "#efbb73"
+        },
+        {
+          "id": "learning-c",
+          "t": 2100000,
+          "name": "03 · Двойной щелчок по составному титру",
+          "color": "#b19af7"
+        }
+      ],
+      "captions": []
+    },
+    {
+      "id": "radio-coda",
+      "name": "Финал · два титра",
+      "tracks": [
+        {
+          "id": "t1",
+          "name": "Титры",
+          "kind": "text",
+          "hidden": false,
+          "muted": false,
+          "locked": false,
+          "clips": [
+            {
+              "id": "eagle-note",
+              "start": 0,
+              "duration": 290000,
+              "kind": "text",
+              "text": "04   /   ВОЗВРАЩЕНИЕ",
+              "fontSize": 34,
+              "x": -0.29,
+              "y": -0.35,
+              "fontFamily": "ibmplexmono",
+              "color": "#faf2da",
+              "source": {},
+              "sourceIn": 0,
+              "editOrder": 0,
+              "implicitSourceIn": true
+            },
+            {
+              "id": "zero-signal-title",
+              "start": 290000,
+              "duration": 310000,
+              "kind": "text",
+              "text": "СИГНАЛ ПРИНЯТ",
+              "fontSize": 34,
+              "x": -0.29,
+              "y": -0.35,
+              "fontFamily": "ibmplexmono",
+              "color": "#faf2da",
+              "source": {},
+              "sourceIn": 0,
+              "editOrder": 1,
+              "implicitSourceIn": true
+            }
+          ]
+        }
+      ],
+      "markers": [],
+      "captions": []
+    }
+  ]
+}

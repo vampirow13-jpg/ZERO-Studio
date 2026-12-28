@@ -1,0 +1,31 @@
+RedCon Studio — media attribution
+
+KSC_69-71212-sRGB~medium.mp4 · NASA / Marshall Space Flight Center; 70-мм трансфер: James Bilbrey · NASA Media Usage Guidelines (US government material; no endorsement)
+https://images.nasa.gov/details/KSC_69-71212-sRGB
+
+earth.jpg · NASA · NASA Media Usage Guidelines (US government material; no endorsement)
+https://science.nasa.gov/resource/apollo-11-view-of-moon-limb-with-earth-on-the-horizon/
+
+foot.jpg · NASA / Edwin “Buzz” Aldrin · NASA Media Usage Guidelines (US government material; no endorsement)
+https://science.nasa.gov/resource/apollo-11-bootprint/
+
+eagle.jpg · NASA · NASA Media Usage Guidelines (US government material; no endorsement)
+https://science.nasa.gov/resource/eagles-return/
+
+radio.mp3 · NASA / Apollo 11 mission communications · NASA Media Usage Guidelines (US government material; no endorsement)
+https://www.nasa.gov/historical-sounds/
+
+Гул двигателя · Kenney · CC0-1.0
+https://opengameart.org/content/sci-fi-sounds
+
+Карточка фильма · подписи.png · RedCon Studio · CC0-1.0
+Editor-native original information plate; scripts/tools/build_studio_demo.py
+
+Пролёт · средний · мягкий · Wyzowl · CC0-1.0
+https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav
+
+Удар · глубокий · мягкий · Wyzowl · CC0-1.0
+https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-deep-soft.wav
+
+Блеск · короткий · мягкий · Wyzowl · CC0-1.0
+https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-short-soft.wav

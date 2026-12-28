@@ -1,0 +1,17 @@
+#pick15{margin-left:auto;color:#bbc6cd;display:grid;place-items:center;border:0;border-radius:6px;background:transparent;padding:4px}
+#pick15[hidden],.batch15[hidden],.library.picking15 #binNote{display:none!important}
+#pick15:hover,#pick15[aria-pressed=true]{color:#7de8c4;background:#7de8c419}
+#assets{user-select:none;outline:none}
+#assets .studio-card{position:relative}
+#assets .studio-card.picked15{background:#78e4bc18;outline:2px solid #80e4c2;outline-offset:-1px;border-radius:7px}
+#assets .studio-card .mark15{box-sizing:border-box;position:absolute;top:5px;left:5px;z-index:9;background:#162324d9;color:transparent;border:1px solid #b4c8cb;border-radius:5px;width:17px;height:17px;cursor:pointer;display:none;text-align:center;font:700 13px/15px "Segoe UI"}
+#assets .studio-card:is(:hover,:focus-visible) .mark15,.picking15 #assets .studio-card .mark15{display:block}
+#assets .studio-card.picked15 .mark15{color:#0d3326;background:#89eac8;border-color:#89eac8}
+#assets .studio-card:hover .typeStamp,.picking15 .typeStamp{opacity:0}
+.rubber15{position:fixed;pointer-events:none;z-index:99990;border:1px solid #93f7d5;background:#69edc52d;border-radius:3px;box-sizing:border-box}
+.batch15{display:flex;gap:6px;align-items:center;flex:none;padding:5px 8px;font-size:11px;border-top:1px solid #ffffff16;background:#1b2022;color:#a9e8d5;flex-wrap:wrap}
+.batch15 b{margin-right:auto}
+.batch15 button{color:#d7e2df;font-size:11px;border:1px solid #ffffff14;border-radius:6px;background:#ffffff0a;padding:4px 7px}
+.batch15 #add15{background:#93e7ca;color:#152d27;font-weight:600}
+.batch15 button:disabled{opacity:.5}
+.batch15 #clear15{font-size:17px;padding:1px 6px}

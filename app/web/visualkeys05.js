@@ -1,0 +1,19 @@
+/* Clip-local numeric keyframes for the mask and RGB key; source files stay untouched. */
+(()=>{'use strict';
+const defaults={mask05:{cx:.5,cy:.5,width:.65,height:.65,rotation:0,feather:0,roundness:0},key04:{strength:1,tolerance:.15,softness:.08,spill:.55,shadow:0}};
+const L=(a,b)=>tr(a,b),views=new Set(),tm=c=>Math.round(Math.min(c.duration,Math.max(0,pos-c.start))*1000)/1000;
+function points(c,f){return (c[f]?.keys||[]).filter(p=>p&&Number.isFinite(p.t)).slice().sort((a,b)=>a.t-b.t)}
+function values(c,f,t){let s=c[f]||{},D=defaults[f],k=points(c,f),v={};let a=k[0],b=k.at(-1),l=0;if(a){if(t<=a.t)b=a;else if(t>=b.t)a=b;else{let i=k.findIndex(k=>k.t>=t);a=k[i-1];b=k[i];l=(t-a.t)/(b.t-a.t)}}for(let [p,def] of Object.entries(D)){let base=s[p]??def;v[p]=a?(a[p]??base)+((b[p]??base)-(a[p]??base))*l:base}return v}
+function project(c,t){if(!c.mask05?.keys?.length&&!c.key04?.keys?.length)return c;let result={...c};for(let f of Object.keys(defaults))if(c[f]?.keys?.length){let {keys,...s}=c[f];result[f]={...s,...values(c,f,t)}}return result}
+function up(c,f,patch={},t=tm(c)){let s=c[f]||{},ks=points(c,f),here=ks.find(k=>Math.abs(k.t-t)<.02);if(!here&&ks.length>=64){status(L('Лимит: 64 ключа на раздел','Limit: 64 keys per section'));return}let k={...values(c,f,t),...patch,t:here?.t??t};c[f]={...s,keys:[...ks.filter(z=>z!==here),k].sort((a,b)=>a.t-b.t)}}
+function set(c,f,k,v){if(c[f]?.keys?.length&&Object.hasOwn(defaults[f],k))up(c,f,{[k]:v});else c[f]={...c[f],[k]:v}}
+function bar(parent,c,f){let row=el('div','x05buttons');row.classList.add('vk05');let lbl=el('small'),buttons={};let commit=fn=>{if(!T(c.track)?.locked)change(fn)};for(let [id,txt,title,fn] of [
+ ['prev','‹',L('Предыдущий ключ','Previous key'),()=>go(-1)],['add','◆',L('Поставить ключ на курсоре','Add key at playhead'),()=>commit(()=>up(c,f))],['del','−◆',L('Удалить ключ на курсоре','Delete key at playhead'),()=>commit(()=>{let t=tm(c),vs=values(c,f,t),ks=points(c,f).filter(k=>Math.abs(k.t-t)>=.02);c[f]={...c[f],...(!ks.length?vs:{}),keys:ks};if(!ks.length)delete c[f].keys})],['next','›',L('Следующий ключ','Next key'),()=>go(1)]]){
+ let b=btn(txt,fn);b.dataset.vkey=f+'-'+id;b.title=title;b.setAttribute('aria-label',title);buttons[id]=b;row.append(b)}
+ function go(dir){let t=tm(c),a=points(c,f),k=dir<0?a.filter(k=>k.t<t-.02).at(-1):a.find(k=>k.t>t+.02);if(k){stop();seek(c.start+k.t);sync(true)}}
+ row.append(lbl);parent.append(row);let v={row,c,f,lbl,buttons,t:null};views.add(v);update(v,true)}
+function update(v,force){let {f,c,row,buttons,lbl}=v,t=tm(c);if(v.t===t&&!force)return;v.t=t;let ks=points(c,f),locked=!!T(c.track)?.locked,here=ks.some(k=>Math.abs(k.t-t)<.02);buttons.prev.disabled=locked||!ks.some(k=>k.t<t-.02);buttons.next.disabled=locked||!ks.some(k=>k.t>t+.02);buttons.del.disabled=locked||!here;buttons.add.disabled=locked||here||ks.length>=64;lbl.textContent=ks.length?'◆ '+ks.length+' · '+(t/1000).toFixed(3)+' '+L('с','s'):L('Без ключей','No keys');if(!ks.length)return;let data=values(c,f,t);
+ for(let [k,n] of Object.entries(data)){if(f==='mask05'){for(let i of row.parentNode.querySelectorAll('[data-x05="'+k+'"],[data-x05="'+k+'-range"]'))if(document.activeElement!==i)i.value=+(n*(k==='rotation'?1:100)).toFixed(3)}else {let i=row.parentNode.querySelector('[data-vkf="'+k+'"]');if(i&&document.activeElement!==i){i.value=Math.round(n*100);i.nextElementSibling.textContent=i.value+'%'}}}}
+let last=0;function sync(force=false){if(!force&&playing&&performance.now()-last<160)return;last=performance.now();for(let v of views)if(!v.row.isConnected){views.delete(v)}else update(v,force)}
+function freeze(dst,c,t){for(let f of Object.keys(defaults))if(c[f]?.keys?.length){dst[f]={...dst[f],...values(c,f,t)};delete dst[f].keys}}
+window.ZeroVisualKeys={values,project,set,bar,sync,freeze,tm};})();

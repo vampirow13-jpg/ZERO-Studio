@@ -1,0 +1,25 @@
+{
+  "fluentRevision": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+  "kenneyArchives": {
+    "ui": {
+      "page": "https://opengameart.org/content/interface-sounds",
+      "download": "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+      "sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "rpg": {
+      "page": "https://opengameart.org/content/50-rpg-sound-effects",
+      "download": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+      "sha256": "3ae398ad63e293f9c450bda22d5d81c3af69c74df66fc1400f33c012c0bbc231"
+    },
+    "sci": {
+      "page": "https://opengameart.org/content/sci-fi-sounds",
+      "download": "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+      "sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04"
+    },
+    "animals": {
+      "page": "https://opengameart.org/content/animal-pack-redux",
+      "download": "https://opengameart.org/sites/default/files/kenney_animalPackRedux.zip",
+      "sha256": "03cc5aa8ae80fabd4c711040e7beee34b09f2373a05d9e871dccea00d289b651"
+    }
+  }
+}

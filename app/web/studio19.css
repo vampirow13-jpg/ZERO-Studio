@@ -1,0 +1,26 @@
+#details .a14 .a14-nav:has([data-audio14=studio19]){grid-template-columns:repeat(3,minmax(0,1fr)) 27px 27px;gap:1px}
+#details .a14 .a14-nav [data-audio14]{font-size:clamp(10px,3.3cqw,13px);padding:0 2px;gap:4px;min-width:0}
+@container (max-width:430px){#details .a14 .a14-nav [data-audio14] svg{display:none}}
+#details .a14 .mix19{display:grid;gap:8px;margin:12px 0 20px;min-width:0;grid-template-columns:minmax(0,1fr)}
+#details .mix19 details{min-width:0;padding:0 10px 9px;border:1px solid #ffffff16;background:#0002;border-radius:11px}
+#details .mix19 summary{font-size:13px;font-weight:600;cursor:pointer;padding:10px 0 4px}
+.mix19 summary::marker{color:var(--mint14)}
+.mix19-presets,.mix19-ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:6px 0}
+#details .a14 .mix19 button{min-height:28px;font-size:12px;margin:0;border-radius:7px}
+#details .mix19 .a14-note{display:block;padding:4px 0;white-space:normal}
+#details .mix19 .a14-row{flex-wrap:wrap;justify-content:space-between;margin-top:6px}
+#details .mix19 .fader19{display:grid;grid-template-columns:minmax(68px,33%) 1fr 65px;gap:6px;align-items:center;font-size:12px;min-height:30px;white-space:normal}
+#details .mix19 output{font:11px/1.5 Consolas,monospace;color:var(--mint14);text-align:right}
+#details .mix19 input[type=range]{appearance:auto;accent-color:var(--mint14);width:100%;margin:0;min-width:0;padding:0;cursor:pointer}
+.bands19{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:8px 0;background:linear-gradient(transparent 49.5%,#ffffff1c 50%,transparent 50.5%)}
+#details .mix19 .band19{display:grid;justify-items:center;gap:6px;font-size:11px;font-variant-numeric:tabular-nums}
+#details .mix19 .band19 input[type=range]{width:18px;height:100px;writing-mode:vertical-lr;direction:rtl}
+.mix19-meter{display:flex;justify-content:space-between;position:relative;padding:4px 0 9px;margin-bottom:6px}
+.mix19-meter:before,.mix19-meter:after{content:"";position:absolute;bottom:0;left:0;right:0;height:5px;background:#ffffff12;border-radius:2px}
+.mix19-meter:after{clip-path:inset(0 calc(100% - var(--db19,0%)) 0 0);background:linear-gradient(90deg,#4ad89c 65%,#ece35c 85%,#f47170)}
+
+
+#details .deck17:has([data-weather-sound]){gap:7px}
+#details .deck17:has([data-weather-sound]) input[type=range]{width:100%;margin:0;padding:0}
+#details .deck17:has([data-weather-sound]) output{font:500 13px/1.3 "Segoe UI",sans-serif;letter-spacing:normal;font-variant-numeric:tabular-nums}
+#details .deck17:has([data-weather-sound]) small{font:12px/1.4 "Segoe UI",sans-serif;letter-spacing:normal}

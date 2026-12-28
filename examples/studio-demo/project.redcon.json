@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "ticksPerSecond": 1000,
+  "name": "К Луне · Полётный архив",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "#102724",
+  "tracks": [
+    {
+      "id": "v1",
+      "name": "Кинохроника",
+      "kind": "video",
+      "hidden": false,
+      "muted": false,
+      "locked": false
+    },
+    {
+      "id": "v2",
+      "name": "Графика",
+      "kind": "video",
+      "hidden": false,
+      "muted": false,
+      "locked": false
+    },
+    {
+      "id": "t1",
+      "name": "Титры",
+      "kind": "text",
+      "hidden": false,
+      "muted": false,
+      "locked": false
+    },
+    {
+      "id": "a1",
+      "name": "Звук",
+      "kind": "audio",
+      "hidden": false,
+      "muted": false,
+      "locked": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "d9725fa1eca5feb1b6666c3e7dc19682d9e3a01ba0794bb359b5f4373e97f79f",
+      "name": "01 · Старт — плёнка 70 мм.mp4",
+      "kind": "video",
+      "duration": 6500,
+      "width": 720,
+      "height": 720,
+      "hasAudio": false,
+      "credit": {
+        "title": "KSC_69-71212-sRGB~medium.mp4",
+        "author": "NASA / Marshall Space Flight Center; 70-мм трансфер: James Bilbrey",
+        "source": "https://images.nasa.gov/details/KSC_69-71212-sRGB",
+        "download": "https://images-assets.nasa.gov/video/KSC_69-71212-sRGB/KSC_69-71212-sRGB~medium.mp4",
+        "sourceSha256": "2928888df89bffb3c157867f98e6ec041c139122a138fc88d14c928818c18636",
+        "edit": "Apollo 11 launch transfer from 70mm; 31.0–37.5 s extract, no sound; no additional speed change.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "abccde3c265c19b13a064b330a076e0c2d6a225b94a37b79688eeb1ba1321dd9",
+      "name": "02 · Земля над Луной.jpg",
+      "kind": "image",
+      "duration": 5000,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "credit": {
+        "title": "earth.jpg",
+        "author": "NASA",
+        "source": "https://science.nasa.gov/resource/apollo-11-view-of-moon-limb-with-earth-on-the-horizon/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/as11-44-6549_orig.jpg",
+        "sourceSha256": "110cb66ee1361c3459cfc7f5b0aa64cef61f1b46aaf473199dbc636d589580b4",
+        "edit": "Earth over lunar limb; AS11-44-6549; reframed as a 16:9 JPG.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "8db3fd5304957a10b3856bfd91f3fada9dda68b6717b814dab4ffe83e4610ee0",
+      "name": "03 · След на поверхности.jpg",
+      "kind": "image",
+      "duration": 5000,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "credit": {
+        "title": "foot.jpg",
+        "author": "NASA / Edwin “Buzz” Aldrin",
+        "source": "https://science.nasa.gov/resource/apollo-11-bootprint/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/09/GPN-2001-000014.jpg",
+        "sourceSha256": "5e62af6678fda6f31efcf9cf4bbd23412dcbd067c19a0dbe79abcd8757e669af",
+        "edit": "Apollo 11 Bootprint; AS11-40-5878; reframed as a 16:9 JPG.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "b8d074bcce02214404936e1d26f561791efd91942fddf65b6361b5fc75c6ceee",
+      "name": "04 · Возвращение Орла.jpg",
+      "kind": "image",
+      "duration": 5000,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "credit": {
+        "title": "eagle.jpg",
+        "author": "NASA",
+        "source": "https://science.nasa.gov/resource/eagles-return/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/08/as11_44_6642.jpg",
+        "sourceSha256": "48fc35163f1da318c3b1ee79c03a8ca08328d4402afca2a92077047b4ee1ccb3",
+        "edit": "Eagle’s Return; AS11-44-6642; reframed as a 16:9 JPG.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "a1bea0b842316f92f291c5e80a7596bdc8890d09c36179cf030a4ff3ff3492cb",
+      "name": "Радиосвязь · Орёл совершил посадку.wav",
+      "kind": "audio",
+      "duration": 5331,
+      "width": 0,
+      "height": 0,
+      "hasAudio": true,
+      "credit": {
+        "title": "radio.mp3",
+        "author": "NASA / Apollo 11 mission communications",
+        "source": "https://www.nasa.gov/historical-sounds/",
+        "download": "https://www.nasa.gov/wp-content/uploads/2015/01/569462main_eagle_has_landed.mp3",
+        "sourceSha256": "c2cf9c2754ec3c2f7315acd4fcdd7d892fb2027919c1a80adf90a49f63c0316c",
+        "edit": "Eagle Has Landed; historical audio; converted to PCM 48 kHz, mono.",
+        "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+        "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      }
+    },
+    {
+      "id": "0c959588d1bf9f6e115469f25129f582d55c5838db623f1b49319b8085beb51b",
+      "name": "Звуковое оформление · Гул.wav",
+      "kind": "audio",
+      "duration": 5000,
+      "width": 0,
+      "height": 0,
+      "hasAudio": true,
+      "credit": {
+        "author": "Kenney",
+        "license": "CC0-1.0",
+        "source": "https://opengameart.org/content/sci-fi-sounds",
+        "upstreamPath": "Audio/spaceEngineLarge_000.ogg"
+      }
+    },
+    {
+      "id": "66614792c691bfde0252eb1c87ffad56d6119dcfee4fc4720dd8dc209de18b06",
+      "name": "Карточка фильма · подписи.png",
+      "kind": "image",
+      "duration": 5000,
+      "width": 1920,
+      "height": 1080,
+      "hasAudio": false,
+      "credit": {
+        "author": "RedCon Studio",
+        "source": "Editor-native original information plate; scripts/tools/build_studio_demo.py",
+        "license": "CC0-1.0",
+        "note": "Original layout; IBM Plex Mono / Manrope (SIL OFL). No NASA logo or mission patch."
+      }
+    }
+  ],
+  "clips": [
+    {
+      "id": "shot-liftoff",
+      "track": "v1",
+      "asset": "d9725fa1eca5feb1b6666c3e7dc19682d9e3a01ba0794bb359b5f4373e97f79f",
+      "start": 0,
+      "duration": 3250,
+      "in": 750,
+      "scale": 0.97,
+      "x": 0.207
+    },
+    {
+      "id": "shot-earth",
+      "track": "v1",
+      "asset": "abccde3c265c19b13a064b330a076e0c2d6a225b94a37b79688eeb1ba1321dd9",
+      "start": 3250,
+      "duration": 2500,
+      "in": 0,
+      "scale": 1.075,
+      "keys": [
+        {
+          "t": 0,
+          "x": -0.017,
+          "y": 0.002
+        },
+        {
+          "t": 2500,
+          "x": 0.012,
+          "y": -0.008
+        }
+      ]
+    },
+    {
+      "id": "shot-foot",
+      "track": "v1",
+      "asset": "8db3fd5304957a10b3856bfd91f3fada9dda68b6717b814dab4ffe83e4610ee0",
+      "start": 5750,
+      "duration": 2500,
+      "in": 0,
+      "scale": 1.07,
+      "keys": [
+        {
+          "t": 0,
+          "x": 0.012,
+          "y": -0.02
+        },
+        {
+          "t": 2500,
+          "x": -0.015,
+          "y": 0.012
+        }
+      ]
+    },
+    {
+      "id": "shot-eagle",
+      "track": "v1",
+      "asset": "b8d074bcce02214404936e1d26f561791efd91942fddf65b6361b5fc75c6ceee",
+      "start": 8250,
+      "duration": 3250,
+      "in": 0,
+      "scale": 1.06,
+      "keys": [
+        {
+          "t": 0,
+          "x": -0.018,
+          "y": 0.006
+        },
+        {
+          "t": 3250,
+          "x": 0.014,
+          "y": -0.009
+        }
+      ]
+    },
+    {
+      "id": "opening-plate",
+      "track": "v2",
+      "asset": "66614792c691bfde0252eb1c87ffad56d6119dcfee4fc4720dd8dc209de18b06",
+      "start": 0,
+      "duration": 3250,
+      "in": 0
+    },
+    {
+      "id": "headline",
+      "track": "t1",
+      "start": 0,
+      "duration": 3250,
+      "kind": "text",
+      "text": "К Луне",
+      "fontSize": 154,
+      "x": -0.315,
+      "y": -0.034,
+      "fontFamily": "cormorantgaramond",
+      "color": "#faf2da"
+    },
+    {
+      "id": "earth-note",
+      "track": "t1",
+      "start": 3500,
+      "duration": 1800,
+      "kind": "text",
+      "text": "02   /   ЗЕМЛЯ НАД ЛУНОЙ",
+      "fontSize": 34,
+      "x": -0.29,
+      "y": -0.35,
+      "fontFamily": "ibmplexmono",
+      "color": "#faf2da"
+    },
+    {
+      "id": "eagle-note",
+      "track": "t1",
+      "start": 8625,
+      "duration": 2500,
+      "kind": "text",
+      "text": "04   /   НА ПУТИ ДОМОЙ",
+      "fontSize": 34,
+      "x": -0.29,
+      "y": -0.35,
+      "fontFamily": "ibmplexmono",
+      "color": "#faf2da"
+    },
+    {
+      "id": "score-engine",
+      "track": "a1",
+      "asset": "0c959588d1bf9f6e115469f25129f582d55c5838db623f1b49319b8085beb51b",
+      "start": 0,
+      "duration": 3750,
+      "in": 0,
+      "volume": -15,
+      "fadeIn": 230,
+      "fadeOut": 650
+    },
+    {
+      "id": "comms",
+      "track": "a1",
+      "asset": "a1bea0b842316f92f291c5e80a7596bdc8890d09c36179cf030a4ff3ff3492cb",
+      "start": 4250,
+      "duration": 5331,
+      "in": 0,
+      "volume": -3,
+      "fadeIn": 12,
+      "fadeOut": 45
+    }
+  ],
+  "markers": [
+    {
+      "id": "m0",
+      "t": 3250,
+      "name": "Земля"
+    },
+    {
+      "id": "m1",
+      "t": 5750,
+      "name": "След"
+    },
+    {
+      "id": "m2",
+      "t": 8250,
+      "name": "Возвращение"
+    }
+  ],
+  "captions": [],
+  "description": "Архивный этюд об Аполлоне-11: подлинная киноплёнка, три фотографии и запись переговоров. Вступительный гул — звуковой дизайн Kenney, не архивный звук запуска.",
+  "credits": [
+    {
+      "title": "KSC_69-71212-sRGB~medium.mp4",
+      "author": "NASA / Marshall Space Flight Center; 70-мм трансфер: James Bilbrey",
+      "source": "https://images.nasa.gov/details/KSC_69-71212-sRGB",
+      "download": "https://images-assets.nasa.gov/video/KSC_69-71212-sRGB/KSC_69-71212-sRGB~medium.mp4",
+      "sourceSha256": "2928888df89bffb3c157867f98e6ec041c139122a138fc88d14c928818c18636",
+      "edit": "Apollo 11 launch transfer from 70mm; 31.0–37.5 s extract, no sound; no additional speed change.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "title": "eagle.jpg",
+      "author": "NASA",
+      "source": "https://science.nasa.gov/resource/eagles-return/",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/08/as11_44_6642.jpg",
+      "sourceSha256": "48fc35163f1da318c3b1ee79c03a8ca08328d4402afca2a92077047b4ee1ccb3",
+      "edit": "Eagle’s Return; AS11-44-6642; reframed as a 16:9 JPG.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "title": "earth.jpg",
+      "author": "NASA",
+      "source": "https://science.nasa.gov/resource/apollo-11-view-of-moon-limb-with-earth-on-the-horizon/",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/as11-44-6549_orig.jpg",
+      "sourceSha256": "110cb66ee1361c3459cfc7f5b0aa64cef61f1b46aaf473199dbc636d589580b4",
+      "edit": "Earth over lunar limb; AS11-44-6549; reframed as a 16:9 JPG.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "title": "foot.jpg",
+      "author": "NASA / Edwin “Buzz” Aldrin",
+      "source": "https://science.nasa.gov/resource/apollo-11-bootprint/",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/09/GPN-2001-000014.jpg",
+      "sourceSha256": "5e62af6678fda6f31efcf9cf4bbd23412dcbd067c19a0dbe79abcd8757e669af",
+      "edit": "Apollo 11 Bootprint; AS11-40-5878; reframed as a 16:9 JPG.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "title": "radio.mp3",
+      "author": "NASA / Apollo 11 mission communications",
+      "source": "https://www.nasa.gov/historical-sounds/",
+      "download": "https://www.nasa.gov/wp-content/uploads/2015/01/569462main_eagle_has_landed.mp3",
+      "sourceSha256": "c2cf9c2754ec3c2f7315acd4fcdd7d892fb2027919c1a80adf90a49f63c0316c",
+      "edit": "Eagle Has Landed; historical audio; converted to PCM 48 kHz, mono.",
+      "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+      "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "author": "RedCon Studio",
+      "source": "Editor-native original information plate; scripts/tools/build_studio_demo.py",
+      "license": "CC0-1.0",
+      "note": "Original layout; IBM Plex Mono / Manrope (SIL OFL). No NASA logo or mission patch."
+    }
+  ]
+}

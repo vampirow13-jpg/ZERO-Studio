@@ -1,0 +1,1 @@
+(()=>{const b=document.createElement('button');b.id='zeroMixOpen';b.textContent=tr('Аудиомикшер','Audio mixer');b.onclick=()=>window.ZeroAudioUI?.openMixer(C()?.track);document.querySelector('.binFoot').append(b)})();

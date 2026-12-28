@@ -1,0 +1,100 @@
+[
+  {
+    "asset": "d9725fa1eca5feb1b6666c3e7dc19682d9e3a01ba0794bb359b5f4373e97f79f",
+    "title": "KSC_69-71212-sRGB~medium.mp4",
+    "author": "NASA / Marshall Space Flight Center; 70-мм трансфер: James Bilbrey",
+    "source": "https://images.nasa.gov/details/KSC_69-71212-sRGB",
+    "download": "https://images-assets.nasa.gov/video/KSC_69-71212-sRGB/KSC_69-71212-sRGB~medium.mp4",
+    "sourceSha256": "2928888df89bffb3c157867f98e6ec041c139122a138fc88d14c928818c18636",
+    "edit": "Apollo 11 launch transfer from 70mm; 31.0–37.5 s extract, no sound; no additional speed change.",
+    "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+    "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "asset": "abccde3c265c19b13a064b330a076e0c2d6a225b94a37b79688eeb1ba1321dd9",
+    "title": "earth.jpg",
+    "author": "NASA",
+    "source": "https://science.nasa.gov/resource/apollo-11-view-of-moon-limb-with-earth-on-the-horizon/",
+    "download": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/as11-44-6549_orig.jpg",
+    "sourceSha256": "110cb66ee1361c3459cfc7f5b0aa64cef61f1b46aaf473199dbc636d589580b4",
+    "edit": "Earth over lunar limb; AS11-44-6549; reframed as a 16:9 JPG.",
+    "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+    "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "asset": "8db3fd5304957a10b3856bfd91f3fada9dda68b6717b814dab4ffe83e4610ee0",
+    "title": "foot.jpg",
+    "author": "NASA / Edwin “Buzz” Aldrin",
+    "source": "https://science.nasa.gov/resource/apollo-11-bootprint/",
+    "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/09/GPN-2001-000014.jpg",
+    "sourceSha256": "5e62af6678fda6f31efcf9cf4bbd23412dcbd067c19a0dbe79abcd8757e669af",
+    "edit": "Apollo 11 Bootprint; AS11-40-5878; reframed as a 16:9 JPG.",
+    "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+    "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "asset": "b8d074bcce02214404936e1d26f561791efd91942fddf65b6361b5fc75c6ceee",
+    "title": "eagle.jpg",
+    "author": "NASA",
+    "source": "https://science.nasa.gov/resource/eagles-return/",
+    "download": "https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/2023/08/as11_44_6642.jpg",
+    "sourceSha256": "48fc35163f1da318c3b1ee79c03a8ca08328d4402afca2a92077047b4ee1ccb3",
+    "edit": "Eagle’s Return; AS11-44-6642; reframed as a 16:9 JPG.",
+    "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+    "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "asset": "a1bea0b842316f92f291c5e80a7596bdc8890d09c36179cf030a4ff3ff3492cb",
+    "title": "radio.mp3",
+    "author": "NASA / Apollo 11 mission communications",
+    "source": "https://www.nasa.gov/historical-sounds/",
+    "download": "https://www.nasa.gov/wp-content/uploads/2015/01/569462main_eagle_has_landed.mp3",
+    "sourceSha256": "c2cf9c2754ec3c2f7315acd4fcdd7d892fb2027919c1a80adf90a49f63c0316c",
+    "edit": "Eagle Has Landed; historical audio; converted to PCM 48 kHz, mono.",
+    "rights": "NASA Media Usage Guidelines (US government material; no endorsement)",
+    "rightsUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "asset": "0c959588d1bf9f6e115469f25129f582d55c5838db623f1b49319b8085beb51b",
+    "title": "Гул двигателя",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "source": "https://opengameart.org/content/sci-fi-sounds",
+    "upstreamPath": "Audio/spaceEngineLarge_000.ogg"
+  },
+  {
+    "asset": "66614792c691bfde0252eb1c87ffad56d6119dcfee4fc4720dd8dc209de18b06",
+    "title": "Карточка фильма · подписи.png",
+    "author": "RedCon Studio",
+    "source": "Editor-native original information plate; scripts/tools/build_studio_demo.py",
+    "license": "CC0-1.0",
+    "note": "Original layout; IBM Plex Mono / Manrope (SIL OFL). No NASA logo or mission patch."
+  },
+  {
+    "asset": "a114611a09e02ab26cfbd8d796279eac358b6df4c3923db3f269ac34c340eeac",
+    "title": "Пролёт · средний · мягкий",
+    "author": "Wyzowl",
+    "license": "CC0-1.0",
+    "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav",
+    "upstreamPath": "sounds/whooshes/whoosh-medium-soft.wav",
+    "origin": "Procedural sound design with Claude under Wyzowl supervision; not a field recording."
+  },
+  {
+    "asset": "5cde20390327d485f3b6c7ce42c295cffa61880d72e3f1238449fb5c32d330e7",
+    "title": "Удар · глубокий · мягкий",
+    "author": "Wyzowl",
+    "license": "CC0-1.0",
+    "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-deep-soft.wav",
+    "upstreamPath": "sounds/impacts/impact-deep-soft.wav",
+    "origin": "Procedural sound design with Claude under Wyzowl supervision; not a field recording."
+  },
+  {
+    "asset": "c0cdc8cc61e6b1dd0b16732161ff3967ad6242e2f673957bef88a49805c6286e",
+    "title": "Блеск · короткий · мягкий",
+    "author": "Wyzowl",
+    "license": "CC0-1.0",
+    "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-short-soft.wav",
+    "upstreamPath": "sounds/shimmers/shimmer-short-soft.wav",
+    "origin": "Procedural sound design with Claude under Wyzowl supervision; not a field recording."
+  }
+]

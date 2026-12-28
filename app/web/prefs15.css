@@ -1,0 +1,48 @@
+body.studio-root dialog.zeroSetting05.prefs15{padding:0;width:min(970px,94vw);max-width:94vw;height:min(665px,89vh);max-height:90vh;border-radius:15px;overflow:hidden;background:#202326;color:#eef3f6;font:13px/1.4 "Segoe UI";border:1px solid #445053}
+body.studio-root dialog.zeroSetting05.prefs15[open]{display:flex;flex-direction:column}
+.prefs15::backdrop,.fxPanel15::backdrop{background:#090c10a8}
+body.studio-root dialog.prefs15>.zHrow{display:flex;justify-content:space-between;align-items:center;padding:11px 16px;border-bottom:1px solid #ffffff14;margin:0}
+body.studio-root dialog.prefs15 h2{font-size:16px;margin:0}
+body.studio-root dialog.prefs15>section{display:grid;grid-template-columns:192px minmax(0,1fr);height:auto;flex:1;min-height:0;overflow:hidden;padding:0;max-height:none}
+body.studio-root dialog.prefs15 nav{padding:15px 10px;background:#1b1e21;border-right:1px solid #ffffff0d;overflow:auto}
+body.studio-root dialog.prefs15 nav button{display:flex;gap:11px;align-items:center;border:0;background:none;color:#bfc8d1;border-radius:7px;padding:11px 12px;margin:2px 0;width:100%;justify-content:start;font:500 13px "Segoe UI"}
+body.studio-root dialog.prefs15 nav button[aria-pressed=true]{background:#76ebc419;color:#93ebcb}
+body.studio-root dialog.prefs15 nav button:hover{background:#ffffff0d}
+body.studio-root dialog.prefs15 .prefsContent15{overflow:auto;padding:15px 25px 20px;min-width:0}
+body.studio-root dialog.prefs15 .prefsContent15>section{padding:0;overflow:visible}
+body.studio-root dialog.prefs15 .prefsContent15>section[hidden],.voice15 [hidden]{display:none!important}
+body.studio-root dialog.prefs15 h3,.voice15 h3{font-size:15px;margin:0 0 13px;padding-bottom:11px;border-bottom:1px solid #ffffff13}
+body.studio-root dialog.prefs15 .prefsContent15>section>label,.about15,.keylist15>div{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:43px;padding:5px 0;margin:0;border-bottom:1px solid #ffffff09;color:#e3e9eb;font-size:12px}
+body.studio-root dialog.prefs15 .prefsContent15>section>label span{flex:1}
+body.studio-root dialog.prefs15 :is(input:not([type=checkbox]),select),.voice15 :is(textarea,select){width:185px;height:31px;background:#2e3337;border:1px solid #ffffff14;color:#e6edee;border-radius:6px;padding:4px 8px;box-sizing:border-box;font:12px "Segoe UI"}
+body.studio-root dialog.prefs15 input[type=checkbox]{width:31px;height:17px;min-width:31px;padding:3px;border:none;border-radius:13px;background:#525860;cursor:pointer;appearance:none}
+body.studio-root dialog.prefs15 input[type=checkbox]::before{content:"";display:block;background:#e7ecee;width:11px;height:11px;border-radius:50%}
+body.studio-root dialog.prefs15 input[type=checkbox]:checked{background:#80e5bf}
+body.studio-root dialog.prefs15 input[type=checkbox]:checked:before{background:#123427;transform:translateX(14px)}
+body.studio-root dialog.prefs15 p,body.studio-root dialog.prefs15 small,.voice15 small{display:block;font-size:12px;color:#a6b5bb;line-height:1.5}
+body.studio-root dialog.prefs15 :is(.prefsContent15,.prefsFooter15) button,.voice15 button{background:#33383d;border:1px solid #ffffff13;border-radius:6px;color:#e6eef1;padding:6px 9px;margin:4px 3px;font:12px "Segoe UI"}
+body.studio-root dialog.prefs15 :is(.prefsContent15,.prefsFooter15) button:hover{border-color:#78d5b6}
+body.studio-root dialog.prefs15 .prefsFooter15{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ffffff14;padding:7px 16px;gap:9px}
+body.studio-root dialog.prefs15 .prefsFooter15 button,.voice15 #speak15{background:#91e8c9;color:#112e27;padding:8px 19px;font-weight:600;cursor:pointer}
+.model15{padding:10px 0;display:grid;grid-template-columns:1fr 75px 115px;gap:6px;align-items:center;border-bottom:1px solid #ffffff09}
+body.studio-root dialog.prefs15 .model15 button:disabled{color:#90e3c2;opacity:1;background:#70e7bc0c}
+.keylist15 span{margin-right:auto}
+body.studio-root dialog.prefs15 .keylist15>div{min-height:35px;padding:1px 0;gap:2px}
+body.studio-root dialog.prefs15 .keylist15 button{margin:0;padding:3px 8px}
+body.studio-root dialog.prefs15 .keylist15 button[data-bind15]{min-width:70px}
+.voice15{grid-column:1/-1;width:100%;min-width:0;display:flex;flex-direction:column;gap:10px;font-size:12px;padding:5px}
+.voice15 :is(textarea,select,input[type=file]){width:100%;max-width:100%}
+.voice15 textarea{height:114px;min-height:64px;resize:vertical}
+.voice15 section{padding:11px;background:#ffffff07;border-radius:7px;display:grid;gap:8px}
+.voice15 input{accent-color:#8ceac3}
+.voice15 label,.vSpeed15{display:flex;gap:8px;align-items:center}
+.vSpeed15 input{flex:1;min-width:45px}
+@media(max-width:880px){body.studio-root dialog.prefs15>section{grid-template-columns:155px minmax(0,1fr)}body.studio-root dialog.prefs15 .prefsContent15{padding:11px}body.studio-root dialog.prefs15 nav button{padding:8px 4px;gap:6px;font-size:11px}}
+
+
+body.studio-root dialog.prefs15 .prefsContent15>section{display:block;background:transparent;border:0;width:100%;max-height:none;max-width:none;box-sizing:border-box}
+body.studio-root dialog.prefs15 .prefsContent15>section[hidden]{display:none}
+body.studio-root dialog.prefs15 .prefsContent15>section>label>span{max-width:65%}
+body.studio-root dialog.prefs15>.prefsFooter15 small{letter-spacing:0}
+
+body.studio-root dialog.zeroSetting05.prefs15>.zHrow{padding:12px 20px;margin:0;min-height:56px}

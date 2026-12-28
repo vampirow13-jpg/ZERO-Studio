@@ -1,0 +1,61 @@
+.studio-root #assets:has(canvas.typeCard16){grid-template-columns:repeat(auto-fit,minmax(min(125px,100%),1fr));gap:11px 8px}
+#assets .studio-card:has(.typeCard16)>small{display:none}
+#assets .studio-card:has(.typeCard16) .thumb{aspect-ratio:1.75;border-radius:9px;background:#24262a;isolation:isolate}
+#assets .capGrid15{grid-template-columns:repeat(auto-fit,minmax(min(125px,100%),1fr));gap:9px}
+#assets .capGrid15 small{font-weight:500;font-size:12px;margin:4px 1px 1px}
+#assets .capGrid15 canvas{width:100%;display:block;border-radius:9px;aspect-ratio:1.8;border:1px solid #ffffff20;box-sizing:border-box;background:#22272a}
+#assets .capGrid15 button:is(:hover,[aria-pressed=true]) canvas{border-color:var(--accent);outline:1px solid var(--accent)}
+#assets .capGrid15 button[aria-pressed=true] small{color:var(--accent)}
+#assets canvas.typeCard16{width:100%;height:100%;object-fit:contain;pointer-events:auto}
+body.studio-root #assets .capGrid15 button{height:auto!important;max-height:none!important;min-width:0;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;overflow:visible}
+body.studio-root #assets .capGrid15 canvas.capDemo16{height:auto!important;aspect-ratio:1.8;flex:none}
+#assets .capGrid15 button small{margin-bottom:0;line-height:16px;flex:none}
+#collections04 .side-group04 button:not(.chosen) svg.navIcon06{color:hsl(var(--hue16,159) 52% 74%);opacity:1}
+#collections04 svg.navIcon06{stroke-linecap:round;stroke-linejoin:round;width:16px;height:16px;flex-shrink:0}
+body[data-tint16] :is(.studio-header,.library,.timeline,.studio-work .inspector,#details,.studio-work .player,.studio-work .monitor,.prefsContent15,dialog.prefs15){background-color:var(--panel)!important}
+body[data-tint16] :is(#rail,.studio-header,.timeline .tools,.prefsFooter15,.prefs15 nav,#collections04,.trackHead,.tl-ruler,.studio-work .panel-title){background-color:var(--band16)!important}
+body[data-tint16] :is(.studio-work,#scroll,#tracks,.timeline #tracks .lane){background-color:var(--track16)!important}
+body[data-tint16] #tracks.tl-studio{--tl-track:var(--track16);--tl-header:var(--band16);--tl-line:var(--line);--tl-mint:var(--accent);--tl-over:var(--card)}
+body[data-tint16] :is(#rail,.timeline,.studio-work,dialog,#details) :is(input,select,button){accent-color:var(--key16)}
+body[data-tint16] :is(.prefs15,#details,#collections04) :is(input[type=text],input[type=number],select,.ztextGroup,textarea,.ins-block,.model15){background:var(--card);border-color:var(--line)}
+body[data-tint16] :is(.ins-block,.ztextGroup,dialog,.timeline,.studio-work) :is(input:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-visible){outline:1px solid var(--accent);outline-offset:1px}
+body[data-tint16] :is(#rail .railbtn.active,#details .ins-tabs button.chosen,#collections04 button.chosen,.timeline .tools button:is(.on,.active,.chosen,[aria-pressed=true]),.timeline .tools label:has(input:checked),dialog.prefs15 nav button[aria-pressed=true],#details button:is(.active,.chosen,[aria-pressed=true]),#details .a14-nav button[aria-selected=true],.library button:is(.chosen,[aria-pressed=true]),#assets .studio-card.picked15 .thumb,.studio-header button[aria-expanded=true]){
+ color:var(--accent)!important;background:var(--studio-soft)!important;border-color:var(--edge16)!important;box-shadow:inset 0 0 0 1px var(--edge16)!important
+}
+body[data-tint16] :is(#rail .active svg,#collections04 button.chosen svg,#details .chosen svg,.timeline .tools button[aria-pressed=true] svg){color:var(--accent)!important;filter:drop-shadow(0 0 4px var(--edge16))!important}
+body[data-tint16] #rail .railbtn.active::after,body[data-tint16] .a14-nav [aria-pressed=true]::after,body[data-tint16] .ins-tabs .chosen::after{background:var(--key16)!important}
+body[data-tint16] :is(#tracks .trackfx15,.library .important04,.timeline .tools button:not(:disabled):hover,.prefs15 nav button:hover,#details .speed05-panel strong,#details .presets16 b,#details .ztextGroup[open] summary,.studio-header button:not(:disabled,.s-primary):hover){color:var(--accent)!important}
+body[data-tint16] :is(#assets .studio-card.picked15,#assets .studio-card:hover .thumb,.trackHead.selected-track04,#tracks .clip.selected){border-color:var(--accent)!important;outline-color:var(--accent)!important}
+body[data-tint16] :is(.prefsFooter15 button,#details [data-speed05=apply],#details [data-set16=apply],.timeline .tools button[aria-checked=true],.library #add15){background:var(--key16)!important;color:var(--on16)!important;border-color:transparent!important;font-weight:600}
+body[data-tint16] .rubber15{background:var(--fade16);border-color:var(--accent)}
+body[data-tint16] .studio-work button:enabled:not([data-fx14]):not([data-style15]):hover{border-color:var(--edge16)}
+.swatches16{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:7px 0 13px}
+body.studio-root dialog.prefs15 .swatches16 button[data-swatch]{width:24px;height:24px;border-radius:50%;min-width:0;padding:0;border:1px solid #ffffff1c}
+.swatches16 button[data-swatch][aria-pressed=true]{outline:1px solid white;outline-offset:2px}
+.swatches16 button:last-child{margin-left:auto}
+body.studio-root .prefs15 .prefsContent15 label.tone16{display:grid;grid-template-columns:1fr minmax(90px,41%) 28px;gap:12px;align-items:center;min-height:38px}
+body.studio-root .prefs15 .tone16 input[type=range]{width:100%;padding:0;background:transparent;border:0}
+.tone16::after{content:attr(data-now);color:var(--accent);text-align:right;font-variant-numeric:tabular-nums}
+.interp16,.presets16{margin:10px 0;padding:12px 10px;border-radius:10px;border:1px solid var(--line);background:var(--band16);display:grid;gap:9px;min-width:0}
+#details .interp16 label{display:grid;grid-template-columns:minmax(72px,1fr) minmax(0,1.6fr);align-items:center;gap:4px;margin:0}
+#details .interp16 label:has(input[type=checkbox]){grid-template-columns:1fr auto}
+#details .interp16 label[hidden]{display:none}
+#details .interp16 select{max-width:100%;width:100%;min-width:0;font-size:12px}
+.interp16 small{color:#b3c1cd;line-height:1.45;font-size:12px}
+#details .presets16>div{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:6px}
+#details .presets16>div:has([data-set16=scope]){grid-template-columns:1fr 1.2fr}
+#details .presets16 :is(input,select,button){min-width:0;width:100%;border-radius:6px;font-size:12px;height:32px}
+#details .presets16 b{font-size:13px}
+
+
+#assets .capGrid15 button small{letter-spacing:.015em;text-transform:none}
+body[data-tint16] #assets svg.wave{color:var(--accent);background:linear-gradient(160deg,var(--studio-soft),#121d24)}
+
+body[data-tint16] #details .a14,body[data-tint16] #audioDetail14{--mint14:var(--accent)}
+body[data-tint16] .studio-work #details .ins-tabs button{border-radius:9px}
+body[data-tint16] #details .a14-nav button[aria-pressed=true]{border-radius:8px 8px 0 0}
+#assets .capGrid15 button{overflow:visible}
+
+body.studio-root #details small.interpNote16{font:400 12px/1.45 "Segoe UI",sans-serif;letter-spacing:normal;text-transform:none;color:#b1bfc9}
+#details .interp16 label:first-of-type{grid-template-columns:minmax(54px,1fr) minmax(0,2.5fr)}
+@container (max-width:310px){#details .interp16 label:not(:has(input)){display:flex;flex-direction:column;align-items:stretch}}
